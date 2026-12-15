@@ -1,0 +1,23 @@
+{
+  "name": "playwright-actions-module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vijayalakshmim-code/playwright-actions-module.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vijayalakshmim-code/playwright-actions-module/issues"
+  },
+  "homepage": "https://github.com/vijayalakshmim-code/playwright-actions-module#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}

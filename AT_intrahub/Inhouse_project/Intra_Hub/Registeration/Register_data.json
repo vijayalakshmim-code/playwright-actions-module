@@ -1,0 +1,213 @@
+{
+
+    "invalidinputs":[
+        {
+            "testName": "DT_003 (Organization name in special characters)",
+            "organizationname": "@#$%^^*",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_004 (Organization name in white spaces)",
+            "organizationname": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_005 (Organization name field is empty)",
+            "organizationname": "",
+            "errormessage": "Please enter the organization name"
+        },
+        {
+            "testName": "DT_006 (Organization name more than 100 characters)",
+            "organizationname": "Global Software Solutions and Advanced Artificial Intelligence Technology Research and Development Private Limited Corporation",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_007 (Organization name shorter)",
+            "organizationname": "A2",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_008 (Organization location in special characters)",
+            "organizationlocation": "@#$%^^*",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_009 (Organization location in white spaces)",
+            "organizationlocation": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_010 (Organization location field is empty)",
+            "organizationlocation": "",
+            "errormessage": "Please enter the organization location"
+        },
+        {
+            "testName": "DT_011 (Organization location more than 100 characters)",
+            "organizationlocation": "Coimbatore International Airport, Airport Road, Civil Aerodrome Post, Peelamedu, Coimbatore, Tamil Nadu, 641014, India",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_012 (Organization location shorter)",
+            "organizationlocation": "12B",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_013 (Employee name in special characters)",
+            "employeename": "@#$%^^*",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_014 (Employee name in white spaces)",
+            "employeename": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_015 (Employee name field is empty)",
+            "employeename": "",
+            "errormessage": "Please enter the employee name"
+        },
+        {
+            "testName": "DT_016 (Employee name more than 100 characters)",
+            "employeename": "Alexander-Christopher Maximilian-Emmanuel von Hochmeister-Schwarzenberg-Hohenlohe-Waldburg-Schillingsfürst",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_017 (Employee name shorter)",
+            "employeename": "AB",
+            "errormessage": "maximum 100 characters are allowed"
+        },
+        {
+            "testName": "DT_018 (Employee email without domain)",
+            "employeeemail": "vijayalakshmim",
+            "errormessage": " Please enter valid email"
+        },
+        {
+            "testName": "DT_019 (Employee email only domain)",
+            "employeeemail": "@rajasri.net",
+            "errormessage": "Please enter valid email"
+        },
+        {
+            "testName": "DT_020 (Employee email in special characters)",
+            "employeeemail": "@#$%^^*",
+            "errormessage": "Please enter valid email"
+        },
+        {
+            "testName": "DT_021 (Employee email already exists)",
+            "employeeemail": "vijayalakshmim@rajasri.net",
+            "errormessage": "Email or Code already exists! Please try again"
+        },
+        {
+            "testName": "DT_022 (Employee email in white spaces)",
+            "employeeemail": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_023 (Employee email field is empty)",
+            "employeeemail": "",
+            "errormessage": "Please enter the employee email"
+        },
+        {
+            "testName": "DT_024 (Mobile number in special characters)",
+            "mobilenumber": "@#$%^^*",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_025 (Mobile number in white spaces)",
+            "mobilenumber": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_026 (Mobile number field is empty)",
+            "mobilenumber": "",
+            "errormessage": "Please enter the mobile number"
+        },
+        {
+            "testName": "DT_027 (Mobile number more than 10 or 15 digits)",
+            "mobilenumber": "1234567890123",
+            "errormessage": "minimum 10 and maximum 15 numbers are allowed"
+        },
+        {
+            "testName": "DT_028 (Mobile number less than 10 digits)",
+            "mobilenumber": "1234567",
+            "errormessage": "minimum 10 and maximum 15 numbers are allowed"
+        },
+        {
+            "testName": "DT_029 (Mobile number is already exists)",
+            "mobilenumber": "9876543210",
+            "errormessage": "Email or Code already exists! Please try again"
+        },
+        {
+            "testName": "DT_030 (Mobile number in alphabets)",
+            "mobilenumber": "abcdefghij",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_031(Password in white spaces)",
+            "password": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_032 (Password field is empty)",
+            "password": "",
+            "errormessage": "Please enter the password"
+        },
+        {
+            "testName": "DT_033 (Password less than 5 characters)",
+            "password": "1234",
+            "errormessage": "Minimum 5 and maximum 15 characters are allowed"
+        },
+        {
+            "testName": "DT_034 (Password more than 15 characters)",
+            "password": "1234567890123456",
+            "errormessage": "Minimum 5 and maximum 15 characters are allowed"
+        },
+        {
+            "testName": "DT_035 (Confirm password in white spaces)",
+            "confirmpassword": "     ",
+            "errormessage": "Please enter valid input"
+        },
+        {
+            "testName": "DT_036 (Confirm password field is empty)",
+            "confirmpassword": "",
+            "errormessage": "Please enter the confirm password"
+        },
+        {
+            "testName": "DT_037 (Confirm password less than 5 characters)",
+            "confirmpassword": "1234",
+            "errormessage": "Minimum 5 and maximum 15 characters are allowed"
+        },
+        {
+            "testName": "DT_038 (Confirm password more than 15 characters)",
+            "confirmpassword": "1234567890123456",
+            "errormessage": "Minimum 5 and maximum 15 characters are allowed"
+        },
+        {
+            "testName": "DT_039 (Confirm password not matching with password)",
+            "confirmpassword": "123456",
+            "errormessage": "Password and Confirm Password do not match"
+        },
+        {
+            "testName": "DT_41 (Already existing details)",
+            "organizationname": "Rajasri systems",
+            "organizationlocation": "1st main Road nanganallur",
+            "employeename": "Vijayalakshmi",
+            "employeeemail": "vijayalakshmim@rajasri.net",
+            "mobilenumber": "9876543210",
+            "password": "18Rajasri@",
+            "confirmpassword": "18Rajasri@",
+            "errormessage": "Mobile number or Email already exists"
+        }
+    ],
+    "validinputs": [
+        {
+            "testName": "DT_40 (Valid Registeration)",
+            "organizationname": "Rajasri systems",
+            "organizationlocation": "1st main Road nanganallur",
+            "employeename": "Vijayalakshmi",
+            "employeeemail": "vijayalakshmim@rajasri.net",
+            "mobilenumber": "9876543210",
+            "password": "18Rajasri@",
+            "confirmpassword": "18Rajasri@"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+  "validinputs": [
+    {
+      "testName": "DT_043 (Login with EMail)",
+      "email": "vijayalakshmim@rajasri.net",
+      "password": "18Rajasri@",
+      "expectedUrlSubstring": "",
+      "expectedErrorMessage": "Login successful"
+    },
+    {
+      "testName": "DT_049 (Login with Mobile Number)",
+      "phonenumber": "9876543210",
+      "password": "18Rajasri@",
+      "expectedUrlSubstring": "",
+      "expectedErrorMessage": "Login successful"
+    }
+  ],
+  "invalidinputs": [
+    {
+      "testName": "DT_044 (Invalid email)",
+      "email": "sridhaneshmp@rajasri.net",
+      "password": "18Rajasri@",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_045 (Invalid password)",
+      "email": "vijayalakshmim@rajasri.net",
+      "password": "2kRajasri",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_046 (Invalid Email and Password)",
+      "email": "VM@rajasri.net",
+      "password": "Pass@123",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_047 (Valid email and valid password in caps letter)",
+      "email": "vijayalakshmim@rajasri.net",
+      "password": "18RAJASRI@",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_048 (Valid password in small letter and valid email)",
+      "email": "vijayalakshmim@rajasri.net",
+      "password": "18rajasri@",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_050 (Invalid phone number and valid password)",
+      "phonenumber": "9876543211",
+      "password": "18Rajasri@",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_051 (phone number with more than 10 or 15 digits)",
+      "phonenumber": "987654321012345676",
+      "password": "18Rajasri@",
+      "expectedErrorMessage": "Invalid login credentials"
+    },
+    {
+      "testName": "DT_052 (phone number with less than 10 digits)",
+      "phonenumber": "9876543",
+      "password": "18Rajasri@",
+      "expectedErrorMessage": "Invalid login credentials"
+    }
+  ]
+}
