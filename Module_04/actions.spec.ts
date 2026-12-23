@@ -219,5 +219,86 @@ test.describe('Locators & Actions on a Single URL', () => {
         await expect(page.locator('#event-log-stream')).toContainText('[check()] Trace Viewer checkbox checked');
         await expect(page.locator('#event-log-stream')).toContainText('[uncheck()] Skip Flaky checkbox unchecked');
 
+    });
+    test('TC_011 - selectOption() — Pick Chromium & WebKit & Attach files', async () => {
+        const CK011 = page.locator('#assertion-list li', { hasText: 'Multi-select (chromium + webkit) & ≥2 files uploaded' });
+        await expect(CK011).toContainText('TODO');
+        const CL11 = page.locator('#topic-matrix').getByRole('button', { name: "Multi-option selectOption()", exact: true });
+        await expect(CL11).toContainText("Multi-option selectOption()");
+
+        await page.locator('#multi-browser-select').selectOption(['chromium', 'webkit']);
+        await expect(page.locator('#select-readout')).toContainText('Selected: [chromium, webkit]');
+        await page.locator('#file-upload-input').setInputFiles([
+            'C:\\Users\\admin\\Pictures\\id.jpg',
+            'C:\\Users\\admin\\Pictures\\restaurant.jpg'
+        ]);
+        await expect(page.locator('#file-readout')).toContainText('Files attached: 2 (id.jpg, restaurant.jpg)');
+
+        const row11 = page.locator('#assertion-list li', { hasText: 'Multi-select (chromium + webkit) & ≥2 files uploaded' });
+        await expect(row11).toContainText('PASS');
+
+        const Checklist11 = page.locator('#topic-matrix').getByRole('button', { name: "✓ Multi-option selectOption()", exact: true });
+        await expect(Checklist11).toContainText("✓ Multi-option selectOption()");
+
+        await expect(page.locator('#event-log-stream')).toContainText('[selectOption()] Selected [chromium, webkit]');
+    });
+    test('TC_012 - Drag & Drop', async () => {
+
+        const CK012 = page.locator('#assertion-list li', { hasText: 'dragTo() moved card into Regression Queue' });
+        await expect(CK012).toContainText('TODO');
+
+        const CL12 = page.locator('#topic-matrix').getByRole('button', { name: "dragTo()", exact: true });
+        await expect(CL12).toContainText("dragTo()");
+
+        await page.locator('#drag-card-source').dragTo(page.locator('#drag-drop-zone'));
+        await expect(page.locator('#drag-status')).toContainText('✓ TC-409 moved into Regression Queue');
+
+        const row12 = page.locator('#assertion-list li', { hasText: 'dragTo() moved card into Regression Queue' });
+        await expect(row12).toContainText('PASS');
+
+        const Checklist12 = page.locator('#topic-matrix').getByRole('button', { name: "✓ dragTo()", exact: true });
+        await expect(Checklist12).toContainText("✓ dragTo()");
+
+        await expect(page.locator('#event-log-stream')).toContainText('[dragTo()] Dragged #drag-card-source into #drag-drop-zone');
+    });
+    test.skip('TC_013 - mouse.down() → move() → up()', async () => {
+        const CK013 = page.locator('#assertion-list li', { hasText: 'mouse.down/move/up drew ≥90px stroke' });
+        await expect(CK013).toContainText('TODO');
+
+        const CL13 = page.locator('#topic-matrix').getByRole('button', { name: "mouse.down()/move()/up()", exact: true });
+        await expect(CL13).toContainText("mouse.down()/move()/up()");
+
+        
+
+
+    });
+    test('TC_014 - focus() then blur() to Commit Token & Touch / tap() Gesture Pad', async () => {
+        const CK014 = page.locator('#assertion-list li', { hasText: 'focus()+blur() lifecycle & Touch/tap() verified' });
+        await expect(CK014).toContainText('TODO');
+
+        const CL14 = page.locator('#topic-matrix').getByRole('button', { name: "focus()/blur()", exact: true });
+        await expect(CL14).toContainText("focus()/blur()");
+        const CL15 = page.locator('#topic-matrix').getByRole('button', { name: "tap() gesture support", exact: true });
+        await expect(CL15).toContainText("tap() gesture support");
+
+        await page.locator('#focus-blur-gate').focus();
+        await expect(page.locator('#focus-state')).toContainText('focused');
+        await page.locator('#focus-blur-gate').blur();
+        await expect(page.locator('#blur-state')).toContainText('blurred');
+
+        await page.locator('#touch-gesture-pad').click();
+        await expect(page.locator('#touch-pad-status')).toContainText('✓ Gesture verified via tap()/click');
+
+        const row14 = page.locator('#assertion-list li', { hasText: 'focus()+blur() lifecycle & Touch/tap() verified' });
+        await expect(row14).toContainText('PASS');
+
+        const Checklist14 = page.locator('#topic-matrix').getByRole('button', { name: "✓ focus()/blur()", exact: true });
+        await expect(Checklist14).toContainText("✓ focus()/blur()");
+        const Checklist15 = page.locator('#topic-matrix').getByRole('button', { name: "✓ tap() gesture support", exact: true });
+        await expect(Checklist15).toContainText("✓ tap() gesture support");
+
+        await expect(page.locator('#event-log-stream')).toContainText('[focus()] Input #focus-blur-gate received focus');
+        await expect(page.locator('#event-log-stream')).toContainText('[blur()] Input #focus-blur-gate blurred and committed');
+        await expect(page.locator('#event-log-stream')).toContainText('[tap() / touch] Touch/tap interaction registered (tap()/click)');    
 });
 });
